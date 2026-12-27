@@ -21,6 +21,8 @@ What changed in each release, and why. Newest first.
   `Specification.compile()` returns, so a vsl-core governance spec drives the gate directly.
 - **Gates get a copy of the arguments**, so a gate cannot change what the tool receives.
 
+**Demo:** `demo/` runs Google's open-source small business loan agent without and with VSL, offline.
+
 Tested with vsl-core 0.6.0 against google-adk 1.38.0 and 1.40.0 (Python 3.10), 2.0.0 and 2.9.2
 (Python 3.11) and 2.17.1 (Python 3.11 and 3.13). The tests pin the ADK behaviour the README relies
 on: plugins run before agent callbacks, a turn's tool calls start together, and before 2.8.0 the

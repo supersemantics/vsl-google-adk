@@ -17,6 +17,10 @@ Is not:
 - Automatic interception. The gate must be set on an agent or added to an app's plugins.
 - A gate on tools that run inside the model, such as Gemini's built-in Google Search and code execution. ADK runs no tool callback for those.
 
+## See the difference
+
+[demo/](demo/) runs Google's own open-source loan agent twice, without and with VSL. When the model skips the approval step, or marks an ineligible $700,000 loan as eligible, the original approves the loan. The VSL version stops before the decision is recorded. It runs offline, with no Google account.
+
 ## Install
 
 ```bash

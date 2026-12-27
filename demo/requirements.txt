@@ -1,0 +1,7 @@
+# The adapter in this repo, and what the upstream loan agent imports. Python 3.11 or later.
+-e ..
+google-adk>=2.17,<3
+google-cloud-firestore>=2.21.0
+google-cloud-storage>=2.18.0
+python-dotenv>=1.0.0
+pytest>=7
