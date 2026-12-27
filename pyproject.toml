@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vsl-google-adk"
+version = "0.1.0"
+description = "Google Agent Development Kit (google-adk) adapter for VSL (VERBA Specification Language) governance primitives -- implements vsl-core's VSLAdapter conformance contract."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    # vsl-core, published on PyPI as super-semantics-vsl (imported as vsl_core).
+    # vsl_google_adk also checks the installed version on import (needs >= 0.6.0).
+    "super-semantics-vsl>=0.6,<0.7",
+    # Tested against 1.38.0, 1.40.0, 2.0.0, 2.9.2 and 2.17.1. Before 2.8.0, prefer
+    # runner.run_async() over runner.run(): see "How a denial reaches your code".
+    "google-adk>=1.38,<3",
+]
+keywords = ["governance", "ai-safety", "guardrails", "google-adk", "agent-development-kit", "gemini", "vsl", "verba"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha",
+]
+
+[project.urls]
+Homepage = "https://github.com/supersemantics/vsl-google-adk"
+Repository = "https://github.com/supersemantics/vsl-google-adk"
+Changelog = "https://github.com/supersemantics/vsl-google-adk/blob/HEAD/CHANGELOG.md"
+Issues = "https://github.com/supersemantics/vsl-google-adk/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-asyncio>=0.23"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
