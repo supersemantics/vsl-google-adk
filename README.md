@@ -19,12 +19,12 @@ Is not:
 
 ## See the difference
 
-[demo/](demo/) runs Google's own open-source loan agent twice, without and with VSL. When the model skips the approval step, or marks an ineligible $700,000 loan as eligible, the original approves the loan. The VSL version stops before the decision is recorded. It runs offline, with no Google account.
+[demo/](https://github.com/supersemantics/vsl-google-adk/tree/HEAD/demo) runs Google's own open-source loan agent twice, without and with VSL. When the model skips the approval step, or marks an ineligible $700,000 loan as eligible, the original approves the loan. The VSL version stops before the decision is recorded. It runs offline, with no Google account.
 
 ## Install
 
 ```bash
-pip install git+https://github.com/supersemantics/vsl-google-adk
+pip install vsl-google-adk
 ```
 
 This installs vsl-core (`super-semantics-vsl`, imported as `vsl_core`) and `google-adk` with it. From a local clone of this repo: `pip install -e ".[dev]"`.
@@ -233,4 +233,4 @@ The tests need no Google credentials: `tests/test_real_agent.py` and `tests/test
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](https://github.com/supersemantics/vsl-google-adk/blob/HEAD/LICENSE).
